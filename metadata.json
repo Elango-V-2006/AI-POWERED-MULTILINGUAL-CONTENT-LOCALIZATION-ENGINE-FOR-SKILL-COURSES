@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Vernacular Learning Localizer",
+  "description": "An AI-powered platform to translate, culturally adapt, and voice-enable vocational training content for diverse audiences, simulating an integration with a Learning Management System (LMS).",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
